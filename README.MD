@@ -1,6 +1,6 @@
 # Evangadi Forum
 
->**Team repository — final state October 2026.** The maintained version, with post-review hardening and CI, is [evangadi-forum-ai](https://github.com/hana-Berhe/evangadi-forum-ai).
+> **Team repository — final state October 2026.** The maintained version, with post-review hardening and CI, is [evangadi-forum-ai](https://github.com/hana-Berhe/evangadi-forum-ai).
 
 ## 🌐 Live demo
 

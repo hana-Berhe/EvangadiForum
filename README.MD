@@ -4,7 +4,7 @@
 
 ## 🌐 Live demo
 
-**Website:** https://evangadi-forum-xi-jade.vercel.app
+ **Website:** retired — the maintained app is at https://evangadi-forum-ai.vercel.app
 
 Create your own account, or log in with a sample learner:
 
